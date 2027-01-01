@@ -34,6 +34,9 @@ cd bed-bomb-blocker
 The compiled JAR file can be then found in `build/libs`. The correct file is the one not ending in the `-dev` or `-sources` suffix.
 (Note: you can also run `./gradlew runClient` to start a test client, `./gradlew runServer` to start a test server, or `./gradlew javadoc` to generate documentation.)
 
+## Versions supported
+This mod currently only supports Minecraft 1.21.11.
+
 ## License
 
 This project is licensed under the terms of the GNU Affero General Public License v3.0 or later. See the [LICENSE](LICENSE) file for details.
